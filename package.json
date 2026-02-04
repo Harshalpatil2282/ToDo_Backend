@@ -1,0 +1,12 @@
+{
+  "name": "todoserver",
+  "version": "1.0.0",
+  "description": "TODO app server",
+  "license": "ISC",
+  "author": "Harshal patil",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "node server.js"
+  }
+}
